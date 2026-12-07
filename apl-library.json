@@ -1,0 +1,20 @@
+{
+  "name": "sherpa_onnx",
+  "package": "sherpa_onnx",
+  "version": "1.0.0",
+  "title": "مكتبة sherpa_onnx — مكتبة sherpa_onnx للغة APL للغة APL",
+  "description": "مكتبة sherpa_onnx للغة APL. كلمات عربية للغة APL تلف حزمة sherpa_onnx.",
+  "entry": "sherpa_onnx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sherpa_onnx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sherpa_onnx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sherpa_onnx"
+}
